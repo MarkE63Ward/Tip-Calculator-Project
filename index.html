@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+<body>
+  <div class="MainContainer">
+    <div class="SectionContainer">
+      <h1>Tip Calculator</h1>
+      <input id="totalInput" type="number" placeholder="Enter Total...">
+  
+
+<h2 class="tipSecHead">Tip Percentage</h2>
+      <div class="rdSec">
+ 
+      <label class="radioLbl">10%
+      <input class="radiobtn" id="tip10" type="radio" name="tipPercent" value=".10">
+      </label>
+      <label class="radioLbl">15%
+      <input class="radiobtn" id="tip15"  type="radio" name="tipPercent" value=".15">
+      </label>
+      <label class="radioLbl">20%
+      <input class="radiobtn" id="tip20"  type="radio" name="tipPercent" value=".20" checked>
+      </label>
+      <label class="radioLbl">25%
+      <input class="radiobtn" id="tip25"  type="radio" name="tipPercent" value=".25">
+      </label>
+      </div>
+      <button id="calcBtn" class="btn1">Calculate</button>
+    </div>
+    <div class="Section2Container">
+      
+      <h2 id="totalShown"></h2>
+      <h2 id="tipShown"></h2>
+      <h2 id="mathShown"></h2>
+      <h2 id="answerShown"></h2>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
